@@ -1,28 +1,28 @@
 class AgentHq < Formula
   desc "Local-first AI agent hub: one binary, a markdown vault, chat relays and a web UI"
   homepage "https://agent-hq.online"
-  version "0.9.1-main.970"
+  version "0.9.1-main.1026"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/CalvinMagezi/hq/releases/download/v#{version}/hq-#{version}-darwin-aarch64.tar.gz"
-      sha256 "77a3bbe3b61ef9cbd68a1e2288c1076c60de81ffddcbe9ed79a3bb02d173362c"
+      sha256 "1ceb30f0adae3734aaa1b3fddccf680796bb3116353dd8e7f34931418d9a89f3"
     end
     on_intel do
       url "https://github.com/CalvinMagezi/hq/releases/download/v#{version}/hq-#{version}-darwin-x86_64.tar.gz"
-      sha256 "62c211b3bbc90b79546ef4a323f28ea7da7102fb40e00c4efe28976c795a02cc"
+      sha256 "a3af816b457c6dd865780e111848b3c9e8e04974fad961637a9c627ea50eb2ed"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/CalvinMagezi/hq/releases/download/v#{version}/hq-#{version}-linux-aarch64.tar.gz"
-      sha256 "d52d423e26791819dcc2e14129570dd270ed2588d591ef4c462985a401a79e6c"
+      sha256 "b2095a14fbb23a14e5063eac3800dd13db7f292fc26e020ff74eb6fe594af2d2"
     end
     on_intel do
       url "https://github.com/CalvinMagezi/hq/releases/download/v#{version}/hq-#{version}-linux-x86_64.tar.gz"
-      sha256 "58ee6a5543da520f57ea62ba36d1ac3e1290871b1972ff05f9062eb4d611b94a"
+      sha256 "26c526527a89d2fc3e14cd4e2867f5f7b53121f66d0594ff4a58f56c4adb1ce7"
     end
   end
 
